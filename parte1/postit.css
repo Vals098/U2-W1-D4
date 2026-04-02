@@ -1,0 +1,83 @@
+body {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 2em;
+  font-weight: bold;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#cards {
+  background-color: #666666;
+  max-width: 1300px;
+  min-height: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: space-around;
+  align-items: center;
+  align-content: space-around;
+}
+
+#cards div {
+  width: 200px;
+  padding: 2em 1em;
+  aspect-ratio: 1/0.4;
+  box-shadow: 5px 8px 5px -1px rgba(0, 18, 33, 0.77);
+  display: flex;
+  transition: all 0.3s linear 0s;
+}
+
+.post-it1 {
+  background: linear-gradient(#f9fac8, #bebfa3);
+  justify-content: center;
+  transform: rotate(-8deg);
+}
+
+.post-it2 {
+  background: linear-gradient(#c8fbca, #9eb5a1);
+  justify-content: center;
+  transform: rotate(5deg) translate(10px, 30px);
+}
+
+.post-it3 {
+  background: linear-gradient(#c8c8f6, #8b8c9b);
+  justify-content: center;
+  transform: rotate(-9deg) translate(10px, 5px);
+}
+
+.post-it4 {
+  background: linear-gradient(#c8fbca, #9eb5a1);
+  justify-content: center;
+  transform: rotate(15deg) translate(10px, 50px);
+}
+
+.post-it5 {
+  background: linear-gradient(#f9fac8, #bebfa3);
+  justify-content: center;
+  transform: rotate(-5deg);
+}
+
+.post-it6 {
+  background: linear-gradient(#c8c8f6, #8b8c9b);
+  justify-content: center;
+  transform: rotate(-8deg) translate(-20px, -10px);
+}
+
+.post-it7 {
+  background: linear-gradient(#f9fac8, #bebfa3);
+  justify-content: center;
+  transform: rotate(2deg);
+}
+
+.post-it8 {
+  background: linear-gradient(#c8fbca, #9eb5a1);
+  justify-content: center;
+  transform: rotate(11deg);
+}
+
+#cards div:hover {
+  z-index: 10;
+  transform: scale(1.1);
+}

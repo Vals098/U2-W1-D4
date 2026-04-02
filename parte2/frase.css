@@ -8,3 +8,62 @@
 7 ritardare progressivamente l'animazione delle altre 2 parole 
 */
 
+body {
+    font-family: Georgia, serif;
+    font-size: 2em;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+span i {
+    color: #6a889c
+}
+
+#testoAlternato {
+    min-width: 650px;
+    border: 2px solid black;
+    padding: 2em 2em 2em 1em;
+    display: flex;
+}
+
+p {
+    flex-grow: 1;
+}
+
+span{
+    white-space: nowrap;
+}
+/* parent */
+.parole {
+  position: relative;
+  margin-left: 0.5em
+}
+/* children with absolute */
+.parole i {
+  position: absolute;
+  /* in the same place */
+  left: 0;
+  right: 0;
+  /* let them be hidden */
+  opacity: 0;
+  /* appears from up */
+  transform: translateY(-20px);
+  transition: all 0.5s ease;
+}
+
+
+.parole i.active {
+    /* let the one with the "active" property be seen */
+  opacity: 1;
+  /* fully visible at Y(0) */
+  transform: translateY(0);
+}
+
+/* disappears going down */
+.parole i.exit {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
